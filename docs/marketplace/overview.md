@@ -1,4 +1,4 @@
-![RealizeJSON](https://raw.githubusercontent.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/main/assets/branding/png/realizejson-wordmark-light.png)
+![RealizeJSON](https://raw.githubusercontent.com/kasadara-labs/RealizeJSON/main/assets/branding/png/realizejson-wordmark-light.png)
 
 # RealizeJSON: Live JSON Serialization Preview
 
@@ -143,7 +143,7 @@ labels:
 is planned once it has been validated.
 
 Found a problem or have an idea? Open an issue on
-[GitHub](https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/issues).
+[GitHub](https://github.com/kasadara-labs/RealizeJSON/issues).
 
 ---
 
@@ -151,4 +151,4 @@ Found a problem or have an idea? Open an issue on
 
 RealizeJSON is free and open source under the **Apache License 2.0**, built by
 **Kasadara Technology Solutions Pvt Ltd**. Source code, documentation and the issue tracker are on
-[GitHub](https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON). Contributions are welcome.
+[GitHub](https://github.com/kasadara-labs/RealizeJSON). Contributions are welcome.

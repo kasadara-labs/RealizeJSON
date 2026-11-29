@@ -15,7 +15,7 @@
 | Supported products | Visual Studio 2026 (18.0+), x64. Add Visual Studio 2022 / Arm64 only after validation |
 | Price | Free |
 | License | Apache-2.0 |
-| Repository | https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON |
+| Repository | https://github.com/kasadara-labs/RealizeJSON |
 
 ## Overview (listing body)
 
@@ -79,7 +79,7 @@ Marketplace field length limits have not been re-verified.
 > System.Text.Json and Newtonsoft.Json, live as you type, without building or running your application.
 >
 > Our extensions are open source under the Apache License 2.0. Source code, issue tracking and release notes are on
-> GitHub: https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd
+> GitHub: https://github.com/kasadara-labs
 >
 > [About Kasadara: one or two sentences on what the company does beyond these tools, if it should be public.]
 
@@ -88,8 +88,8 @@ Marketplace field length limits have not been re-verified.
 | Publisher ID | `kasadara` (created) |
 | Logo | Kasadara company logo (not the RealizeJSON icon). |
 | Company website | [Company website, if public] |
-| Support | https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/issues or a support email |
-| Source code | https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd |
+| Support | https://github.com/kasadara-labs/RealizeJSON/issues or a support email |
+| Source code | https://github.com/kasadara-labs |
 
 Before publishing:
 

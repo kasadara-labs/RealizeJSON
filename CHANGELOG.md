@@ -86,9 +86,9 @@ First production release.
 - Installation and in-IDE behavior (the VSIX is built and content-verified by CI, but has not been installed in
   Visual Studio yet). See `IMPLEMENTATION-STATUS.md`.
 
-[Unreleased]: https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/compare/v1.0.1...HEAD
-[1.0.1]: https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/releases/tag/v1.0.1
-[1.0.0]: https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/releases/tag/v1.0.0
-[0.1.2]: https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/releases/tag/v0.1.2
-[0.1.1]: https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/releases/tag/v0.1.1
-[0.1.0]: https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/releases/tag/v0.1.0
+[Unreleased]: https://github.com/kasadara-labs/RealizeJSON/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/kasadara-labs/RealizeJSON/releases/tag/v1.0.1
+[1.0.0]: https://github.com/kasadara-labs/RealizeJSON/releases/tag/v1.0.0
+[0.1.2]: https://github.com/kasadara-labs/RealizeJSON/releases/tag/v0.1.2
+[0.1.1]: https://github.com/kasadara-labs/RealizeJSON/releases/tag/v0.1.1
+[0.1.0]: https://github.com/kasadara-labs/RealizeJSON/releases/tag/v0.1.0

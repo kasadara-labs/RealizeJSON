@@ -1,7 +1,7 @@
 # Installing RealizeJSON
 
 > Download `RealizeJSON-<version>.vsix` and `SHA256SUMS.txt` from
-> [GitHub Releases](https://github.com/Kasadara-Technology-Solutions-Pvt-Ltd/RealizeJSON/releases), or build one with
+> [GitHub Releases](https://github.com/kasadara-labs/RealizeJSON/releases), or build one with
 > `pwsh ./build/package.ps1` on Windows. 0.x releases are pre-releases that have not yet been validated in every IDE.
 
 Verify the download (PowerShell, in the download folder):
